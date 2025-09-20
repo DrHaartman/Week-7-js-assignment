@@ -1,0 +1,75 @@
+#header{
+  background-color: beige;
+  color: #000;
+  text-align: center;
+  padding-left: 50px;
+}
+
+#body{
+  background-color: white;
+  text-align: center;
+}
+
+#btn{
+  color: #000;
+  background-color: grey;
+  padding: 3px;
+  transition: background-color 0.3s ease-in; color: aqua 1s ease-in;
+}
+
+#btn:hover {
+  background-color: blue;
+  color: aqua;
+  transform: scale(1.7);
+  transition: transform 0.3s ease;
+}
+
+#box{
+  background-color: cadetblue;
+  width: 100px;
+  height: 100px;
+  animation: Rotate 4s ease-in infinite alternate;
+  margin: 50px auto;
+}
+
+@keyframes Rotate{
+  0% {
+    transform: translateX(0) rotate(0deg);
+  }
+    50% {
+    transform: translateX(100) rotate(180deg);
+  }
+  100% {
+    transform: translateX(0) rotate(360deg);
+  }
+}
+
+#start, #stop {
+  color: #000;
+  background-color: bisque;
+}
+#start:hover{
+  background-color: beige;
+  color: black;
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+#stop:hover{
+  background-color: red;
+  color: black;
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+
+#rollingBall{
+  background-color: red;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  align-self: start;
+  animation: slide 3s linear infinite;
+}
+@keyframes slide {
+  0% {transform: translateX(300px);}
+  100% {transform: translateX(1000px);}
+}
